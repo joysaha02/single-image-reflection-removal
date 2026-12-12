@@ -4,6 +4,8 @@ This project removes window/glass reflections from a single photo.
 The model receives a photo with a reflection (**blended**) and predicts the clean scene behind the glass
 (**transmission layer**). It is trained and evaluated on the **OpenRR-5k** dataset.
 
+📄 **Full report:** [report/report.pdf](report/report.pdf)
+
 ![Outputs of five models on four validation photos](runs/comparison.png)
 
 *From left to right: input, five of the models (the final model is second from the right), clean target.
