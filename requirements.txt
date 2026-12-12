@@ -1,0 +1,13 @@
+# Exact versions used for this project (Python 3.14).
+# Install with:   pip install -r requirements.txt
+# For a GPU build of PyTorch (CUDA 12.8), install torch/torchvision first, e.g.:
+#   pip install torch==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.10.0
+torchvision==0.25.0
+segmentation-models-pytorch==0.6.0
+pyiqa==0.1.16
+numpy==2.5.2
+pillow==12.3.0
+matplotlib==3.11.2
+huggingface_hub==2.4.0
+opencv-python==5.1.0.95      # only used by official/evaluate.py
